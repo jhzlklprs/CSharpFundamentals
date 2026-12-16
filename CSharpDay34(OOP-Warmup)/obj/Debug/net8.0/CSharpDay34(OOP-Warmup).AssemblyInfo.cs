@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CSharpDay34(OOP-Warmup)")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fce1e6eaeed7c1550a1de42bb0a66e572ed7332e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4d3b11f4ded24ac150781da4ec5341657f11a101")]
 [assembly: System.Reflection.AssemblyProductAttribute("CSharpDay34(OOP-Warmup)")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CSharpDay34(OOP-Warmup)")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
