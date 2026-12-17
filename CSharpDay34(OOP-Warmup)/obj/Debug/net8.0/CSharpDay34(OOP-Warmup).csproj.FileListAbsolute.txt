@@ -1,0 +1,15 @@
+C:\Users\ITD-L0183\Documents\GitHub\CSharpFundamentals\CSharpDay34(OOP-Warmup)\bin\Debug\net8.0\CSharpDay34(OOP-Warmup).exe
+C:\Users\ITD-L0183\Documents\GitHub\CSharpFundamentals\CSharpDay34(OOP-Warmup)\bin\Debug\net8.0\CSharpDay34(OOP-Warmup).deps.json
+C:\Users\ITD-L0183\Documents\GitHub\CSharpFundamentals\CSharpDay34(OOP-Warmup)\bin\Debug\net8.0\CSharpDay34(OOP-Warmup).runtimeconfig.json
+C:\Users\ITD-L0183\Documents\GitHub\CSharpFundamentals\CSharpDay34(OOP-Warmup)\bin\Debug\net8.0\CSharpDay34(OOP-Warmup).dll
+C:\Users\ITD-L0183\Documents\GitHub\CSharpFundamentals\CSharpDay34(OOP-Warmup)\bin\Debug\net8.0\CSharpDay34(OOP-Warmup).pdb
+C:\Users\ITD-L0183\Documents\GitHub\CSharpFundamentals\CSharpDay34(OOP-Warmup)\obj\Debug\net8.0\CSharpDay34(OOP-Warmup).GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ITD-L0183\Documents\GitHub\CSharpFundamentals\CSharpDay34(OOP-Warmup)\obj\Debug\net8.0\CSharpDay34(OOP-Warmup).AssemblyInfoInputs.cache
+C:\Users\ITD-L0183\Documents\GitHub\CSharpFundamentals\CSharpDay34(OOP-Warmup)\obj\Debug\net8.0\CSharpDay34(OOP-Warmup).AssemblyInfo.cs
+C:\Users\ITD-L0183\Documents\GitHub\CSharpFundamentals\CSharpDay34(OOP-Warmup)\obj\Debug\net8.0\CSharpDay34(OOP-Warmup).csproj.CoreCompileInputs.cache
+C:\Users\ITD-L0183\Documents\GitHub\CSharpFundamentals\CSharpDay34(OOP-Warmup)\obj\Debug\net8.0\CSharpDay34(OOP-Warmup).sourcelink.json
+C:\Users\ITD-L0183\Documents\GitHub\CSharpFundamentals\CSharpDay34(OOP-Warmup)\obj\Debug\net8.0\CSharpDay34(OOP-Warmup).dll
+C:\Users\ITD-L0183\Documents\GitHub\CSharpFundamentals\CSharpDay34(OOP-Warmup)\obj\Debug\net8.0\refint\CSharpDay34(OOP-Warmup).dll
+C:\Users\ITD-L0183\Documents\GitHub\CSharpFundamentals\CSharpDay34(OOP-Warmup)\obj\Debug\net8.0\CSharpDay34(OOP-Warmup).pdb
+C:\Users\ITD-L0183\Documents\GitHub\CSharpFundamentals\CSharpDay34(OOP-Warmup)\obj\Debug\net8.0\CSharpDay34(OOP-Warmup).genruntimeconfig.cache
+C:\Users\ITD-L0183\Documents\GitHub\CSharpFundamentals\CSharpDay34(OOP-Warmup)\obj\Debug\net8.0\ref\CSharpDay34(OOP-Warmup).dll
